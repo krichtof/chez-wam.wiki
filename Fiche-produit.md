@@ -1,6 +1,6 @@
 # Fiche Produit
 
-## Le drame
+## Le problème
 
 Les artistes du spectacle vivant souffrent d'une offre notoirement insuffisante en matière de protection sociale, mais les pouvoirs publics sont-ils seuls responsables? Vous-même, pour une soirée festive, un 
 mariage, un baptême, avez peut-être fait appel à un ou des artistes : mais êtes-vous certains de les avoir payés équitablement et dans le respect des règles légales ? Ou pire: peut-être n'avez-vous jamais profité d'un plaisir unique, le privilège de faire venir le spectacle chez vous ! Pourquoi ? Parce que jusqu'à présent, personne ne proposait une façon vraiment simple de le faire...
