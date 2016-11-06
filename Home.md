@@ -4,7 +4,7 @@ Ce wiki met à disposition les informations nécessaires à toute personne souha
 
 ## Chez Wam
 
-CHEZ WAM est une Startup d'Etat en phase de prospection (nous sommes pour l'instant à la recherche d'un porteur administratif). Le produit que nous souhaitons construire est détaillé dans la [fiche produit](https://github.com/sgmap/chez-wam/wiki/Fiche-produit)
+CHEZ WAM est une startup en phase de prospection (nous sommes pour l'instant à la recherche d'un porteur administratif). Le produit que nous souhaitons construire est détaillé dans la [fiche produit](https://github.com/sgmap/chez-wam/wiki/Fiche-produit)
 
 ## Agenda
 
