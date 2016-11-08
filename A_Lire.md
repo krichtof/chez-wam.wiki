@@ -1,0 +1,2 @@
+- Nicolas Colin : [Transition numérique, les 5 étapes du déni ](https://salon.thefamily.co/les-cinq-%C3%A9tapes-du-d%C3%A9ni-a7a06072c9fc#.na8nrpo8o)
+- [An introduction to Wardley (Value Chain) Mapping](http://blog.gardeviance.org/2015/02/an-introduction-to-wardley-value-chain.html)
