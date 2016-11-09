@@ -56,4 +56,4 @@ L'intermittence est une subvention déguisée... j'y étais pendant 10 ans, j'é
 
 Bon, on va pas trouver un commerçant qui dit "tout va bien" quand on lui demande... Mais il y a aussi les salles financées par des collectivités, là c'est plus valoriser le bilan qu'on livre à la mairie... et on peut "enfumer" les majorités qui se succèdent, pas de continuité dans le suivi du projet.
 
-Le vrai problème c'est "pourquoi il y a 150 personnes à Paris qui décident si tu vas rencontrer ton public", alors qu'il y a un vrai besoin de musique... pas seulement sur Internet mais aussi en live.
+**Le vrai problème c'est "pourquoi il y a 150 personnes à Paris qui décident si tu vas rencontrer ton public", alors qu'il y a un vrai besoin de musique... pas seulement sur Internet mais aussi en live.**
