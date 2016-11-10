@@ -1,4 +1,10 @@
-## Où se situe le GUSO organisationnellement?
+## C'est quoi?
+
+Le Guichet Unique Spectacle Occasionnel, créé en 1999.
+
+Source: http://www.sonomag.com/archives/article,Go,comprendre,guso-salut-entrepreneurs-occasionnels-des-salaries-spectacle-vivant,Id,4272.html
+
+## C'est qui?
 
 Le GUSO est un service de la Direction Cinéma Spectacles de Pôle emploi services:
 
