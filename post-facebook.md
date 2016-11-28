@@ -14,8 +14,8 @@ Comprenons-nous bien. Je n'ai rien contre les salles. Un spectacle a souvent bes
 Internet permet de se passer d'intermédiaire. Ou plus précisément, remplacer les intermédiaires par un seul, la plateforme numérique. Il y a un appétit pour la musique sur internet. Faisons en sorte qu'il y ait de l'appétit pour le spectacle vivant dans des lieux alternatifs. Créons ensemble une plateforme qui relie les artistes et les citoyens, rendant plus accessible le spectacle vivant. Créons une plateforme qui ne prenne pas 20% de commission sur les spectacles !
 
 Chiche ? Qui en est ?
-Tu es artiste et tu partages mon constat ? DIS LE ! Et partage le ;)
-Tu es artiste et tu penses que je raconte des conneries ? DIS LE ! Et partage le aussi ;)
+Tu es artiste et tu partages mon constat ? Laisse un commentaire ! Et partage le ;)
+Tu es artiste et tu penses que je raconte des conneries ? Laisse un commentaire ! Et partage le aussi ;)
 
 
 
