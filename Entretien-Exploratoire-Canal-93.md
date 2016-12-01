@@ -1,0 +1,73 @@
+* CANAL 93
+
+- J: plus de gens qui voient du live dans le métro qu'en salle?
+- AM: les salles restent vides!
+- et aussi bcp d'événements gratuits en extérieur
+- J: en salle on arrive souvent après la 1ère partie, on loupe ce qu'on doit découvrir
+- AM: et Nuit Debout c'est des concerts gratuits
+- J: ou des artistes qui investissent des friches, des
+- AM: kioskorama
+- AM: ou des événements payants type festival
+- (ou la Fete de l'Huma)
+- AM: dates à Paris pour communiquer sur des sorties d'album
+- pléthore d'offres et le spectateur ne peut pas suivre
+- sans parler encore des bars
+- J: peu de gratuit organisé par les mairies mais prix bas
+- AM: après c'est différent en provinceS, pas une mais des prv
+- Marseille un cas à part sur la musique
+- Lyon pauvre relatif au statut économique, Nantes/Rennes au top
+- dans tout ce qui est "entre", la salle reste l'offre dominante
+- quand c'est bien fait ce sont des lieux qui irriguent plutôt qu'assèchent
+- une nouvelle ère du spectacle depuis 2-3 ans: nouveaux acteurs du secteur
+- eg Fimalac, fonds d'investissement
+- secteur du spectacle fait de boites assez fragiles, baisse de vente de disques
+- LiveNation - sont là depuis un moment mais c'est l'année où ils prennent la main
+- LN à la base revendeur de tickets, maintenant intégré: le Netflix du secteur
+- gros contrat avec Madonna
+- grosse question des données
+- le MCC est (a été?) divisé en 2, les anciens et les modernes
+- Noosprod (programmateurs de Rock en Seine) racheté par LN
+- spécificité française des festivals adossés à des collectivités
+- mutation du modèle de l'artiste: traditionnellement un artiste faisait du spectacle
+- cf Booba: carrière sur des disques et des clips
+- clivages dans les populations d'usagers: du vertical à l'horizontal
+- plutôt dans les >30 ans, intellos, et pas forcément le public lambda
+- on revient aux années 70 avec les Carpentier vs ceux qui cassent les portes des MJC
+- mouvement des Free Party (comme les rave)
+- les concerts à domicile c'était innovant il y a 10 ans mais maintenant c'est un biz
+- des boites notamment UK qui font des concerts d'appart
+- le noeud là dedans comme ailleurs c'est la donnée
+* (explication du modèle Startup - Etat Plateforme)
+- Culture Barbare
+- question des bars: problème d'argent et problème technique
+- le patron de bar a l'impression que s'il déclare à la SACEM il se prend un contrôle
+- n'enterrez pas les salles trop vite!
+- Le Petit Bain
+- qu'est-ce qui fait qu'on choisit tel artiste?
+- aspects économiques (donc incitatifs)
+- le spectateur-programmateur c'est difficile
+- comment associer les usagers (réguliers, ponctuels, ciblés) au choix?
+- paramètre pour le programmateur: diversité de fournisseurs
+- la où on a du mal c'est recueillir les données qui émanent des usagers
+- changement de municipalité: la nouvelle nous dit "on sait ce que les gens veulent, ce que vous faites c'est nul, progammez untel/unetelle"
+- mon projet à l'origine: faire que le territoire ne soit pas que l'image qu'il donne de lui-même
+- créer qqch qui a de l'aura - un peu comme un club de foot - pour légitimer un sentiment de fierté
+- honnetement qui va voir des concerts en France, 1/10 et seulement certaines catégories
+- par ex ici ceux qui viennent ne sont pas la population locale
+- la politique culturelle du PC qui disait "on implante et dans 10 ans les locaux viendront" n'a pas fonctionné
+- en fait les mômes "exposés" hors cadre familial n'y adhèrent pas
+- le spectacle c'est pour la distinction au sens Bourdieu
+- ...il faut un outil que les gens puissent utiliser comme ils l'entendent...
+- il manque une Agora, parler du spectacle en sortant
+- un moment complet et pas juste le spectacle
+- le spectacle en cité? ça ne marche pas
+- économie de la culture vs du divertissement
+- modèle français avec les listes d'artistes établies par comité d'expert
+- subventions sur la base des SMAC
+- (et la SMAC du 93 c'est le Triton, une boite de jazz)
+- CANAL 93 financé en partie par la ville, département, préfecture, région
+- billetterie <10%
+- spectacle à 400 places perdant à 20€ pour un budget de 12K dont 8K de cachet
+
+(Aside sur "comment peut-on vous être utile")
+- l'UX du spectateur
